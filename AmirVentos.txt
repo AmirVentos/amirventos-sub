@@ -1,0 +1,16 @@
+#profile-title: AmirVentos
+#profile-update-interval: 1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.110.53.234:19999#AmirVentos 🇺🇸 US 01
+ss://2022-blake3-aes-256-gcm:2Pq22x4kCwMqUDdYttru2GF2fAO4Rq6BQZcFTl4Fa%2B4%3D@dc.goharirad.sbs:55315#AmirVentos 🇩🇪 DE 01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.242.5.114:19999#AmirVentos 🇺🇸 US 02
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@80.79.122.164:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=&pbk=0kvrURiB4LuIXe2dK-fmFEoq8Eh26ShDBW93tBCWGVI&security=reality&sid=9f53cfd553a727c7&sni=cdn.external.exit50.eclipsecore.is&type=tcp#AmirVentos 🇪🇪 EE 01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@92.223.88.176:19999#AmirVentos 🇱🇺 LU 01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.110.54.178:19999#AmirVentos 🇺🇸 US 03
+vless://2bfcc0a7-aea6-4cae-8de7-bc76921d2326@nl02.oasisv.su:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&security=reality&sid=e632bdae512b4ccc&sni=nl02.oasisv.su&spx=/&type=tcp#AmirVentos 🇳🇱 NL 01
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@15.204.106.100:19999#AmirVentos 🇺🇸 US 04
+vless://acafe29e-348d-479a-a9d5-9d711ea48f9a@129.203.128.199:443?security=reality&type=tcp&sni=www.apple.com&fp=firefox&flow=xtls-rprx-vision&sid=36e01cd1ef834218&pbk=ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM#AmirVentos 🇯🇵 JP 01
+vmess://eyJhZGQiOiAiNTcuMTI4LjE2NC4yMSIsICJhaWQiOiAwLCAiaG9zdCI6ICJodHRwcy5odHRwLnd3dy5uZXQuY29tLnJhbXNleXYyLmlyLiIsICJpZCI6ICIyNTY4ODliZC04N2Y3LTRjYjUtODg0Mi1jNGZlNDJhMTE4MjkiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2QzZDNMbWx5WVc1b2IzTjBMbU52YlE9PT9lZD0yNTYwIiwgInBvcnQiOiA4MCwgInBzIjogIkFtaXJWZW50b3Mg8J+Hq/Cfh7cgRlIgMDEiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@46.105.222.156:19999#AmirVentos 🇫🇷 FR 02
+vless://ecfab09f-6b48-4b88-b803-464db3ba71de@91.226.198.121:443?security=reality&encryption=none&pbk=KV8so9DWpOxAh9W5yB6sBduzybLXHb4Q62KN_XI3HTo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=home1.15min.club&sid=d18f4e#AmirVentos 🇵🇱 PL 01
+vless://050c401e-3814-4a74-8685-63593439a342@c67s2.portablesubmarines.com:443?security=reality&pbk=BlSccfT5tvDIOS7v9VaPd0ulUNhUdvlMjGiNzDNDUHE&sid=051f20c2344a2dfd&fp=chrome&sni=portal.citygrainla.com&flow=xtls-rprx-vision#AmirVentos 🇺🇸 US 05
+vless://b5c388f7-332b-493d-b5f6-11edf6042a30@23.191.200.207:443?security=reality&type=tcp&packetEncoding=xudp&sni=dl.google.com&fp=chrome&flow=xtls-rprx-vision&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&encryption=none#AmirVentos 🇺🇸 US 06
